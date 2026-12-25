@@ -25,8 +25,6 @@ header::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;hei
 .logos img.a{width:68px;height:68px}.logos img.h{width:118px;height:auto}
 h1{font-size:clamp(28px,7.5vw,40px);line-height:1.05;margin:18px auto 6px;max-width:760px;font-weight:800;letter-spacing:-.01em}
 .sub{max-width:760px;margin:0 auto;opacity:.88;font-size:15px}
-.stats{max-width:760px;margin:16px auto 0;display:flex;gap:8px;flex-wrap:wrap}
-.stats span{background:rgba(255,255,255,.14);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
 .bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px 10px;border-bottom:1px solid var(--line)}
 .bar>div{max-width:760px;margin:0 auto}
 .search{position:relative}
@@ -85,10 +83,9 @@ footer b{color:var(--ink)}
 </head>
 <body>
 <header>
-  <div class="logos"><img class="a" src="logo-anestesia.png" alt="Servicio de Anestesiología, Reanimación y Terapéutica del Dolor"><img class="h" src="logo-son-espases.png" alt="Hospital Universitari Son Espases"></div>
+  <div class="logos"><img class="a" src="logo-anestesia.png" alt="Servicio de Anestesiología, Reanimación y Terapéutica del Dolor"></div>
   <h1>Material de vía aérea pediátrica</h1>
   <p class="sub">Dónde está cada cosa: carros pediátricos, torre de VAD y almacenes de anestesia.</p>
-  <div class="stats" id="stats"></div>
 </header>
 <div class="bar"><div>
   <div class="search">
@@ -103,7 +100,7 @@ footer b{color:var(--ink)}
   <div class="chips" id="chips"></div>
 </div></div>
 <main id="list"><p class="empty">Cargando…</p></main>
-<footer><b>Servicio de Anestesiología, Reanimación y Terapéutica del Dolor</b><br>Hospital Universitari Son Espases · <span id="upd"></span><details id="cred" hidden><summary>Créditos de las imágenes</summary><ul id="credl"></ul></details></footer>
+<footer><span id="upd"></span><details id="cred" hidden><summary>Créditos de las imágenes</summary><ul id="credl"></ul></details></footer>
 
 <script type="text/csv" id="datos">Grupo,Material,Tallas / detalle,Uso / con qué tubo,Estado,Zona,Sitio,Zona 2,Sitio 2,Recambio,SAP,Unidades,Aviso,También se busca como,Foto (enlace),Mostrar
 Tubos de doble luz,TDL izquierdo Rüsch (Teleflex),26 Fr,,Disponible,Almacén F,"Fondo: estantería 7 (metálica), balda de arriba",,,,107853,5,,"doble luz, Robertshaw, DLT",,Sí
@@ -276,12 +273,8 @@ function render(){
   $("t-tipo").setAttribute("aria-selected",view==="tipo"); $("t-ubic").setAttribute("aria-selected",view==="ubic");
   $("chips").innerHTML=ESTADOS.map(([k,l])=>`<button data-e="${k}" aria-pressed="${est===k}">${l}</button>`).join("");
 }
-function stats(){
-  const d=ITEMS.filter(o=>o.estado==="Disponible").length, g=new Set(ITEMS.map(o=>o.grupo)).size, z=new Set(ITEMS.flatMap(o=>o.locs.map(l=>l.z))).size;
-  $("stats").innerHTML=`<span>${plural(d,"material disponible","materiales disponibles")}</span><span>${g} tipos</span><span>${z} ubicaciones</span>`;
-}
 function credits(){const m=new Map();ITEMS.forEach(o=>{if(o.ph&&o.ph.cap)m.set(o.ph.cap,o.ph.url||'')});$("cred").hidden=!m.size;$("credl").innerHTML=[...m].map(([c,u])=>`<li>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(c)}</a>`:esc(c)}</li>`).join('');}
-function load(text,src){ITEMS=toItems(text);stats();render();credits();$("upd").textContent=src;}
+function load(text,src){ITEMS=toItems(text);render();credits();$("upd").textContent="Actualizado: "+src;}
 
 $("list").addEventListener("click",e=>{const b=e.target.closest(".grp>button"); if(!b)return; const s=b.parentElement,k=s.dataset.k;
   if(s.classList.toggle("open"))open.add(k); else open.delete(k); b.setAttribute("aria-expanded",s.classList.contains("open"));});
