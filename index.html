@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Material de vía aérea pediátrica · HUSE</title>
+<meta name="claude:search" content="Guía para el móvil del material de vía aérea pediátrica de un servicio de anestesia: tubos de doble luz, bloqueadores, fibroscopios, videolaringoscopios, tubos, mascarillas laríngeas y guías. Se busca por tipo de material o por ubicación en almacenes y carros, con buscador. Diseño en verde corporativo con fichas desplegables.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0c776f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--verde:#0c776f;--oscuro:#01443d;--medio:#5ea59f;--claro:light-dark(#e3f0ee,#12302c);
+--bg:light-dark(#eef5f4,#0b1a18);--card:light-dark(#fff,#13231f);--ink:light-dark(#10231f,#e6f2ef);--soft:light-dark(#4d625e,#9db8b2);--line:light-dark(#d4e5e2,#24403a);
+--ambar:light-dark(#fff4d6,#3a2f10);--ambarT:light-dark(#7a5500,#f5d27a);--rojo:light-dark(#fde8e6,#3b1714);--rojoT:light-dark(#a1281c,#f4a196);--okT:light-dark(#0c6b5f,#8fd8c9)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Nunito Sans",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit}
+header{background:linear-gradient(160deg,var(--verde) 0%,var(--oscuro) 100%);color:#fff;padding:18px 16px 26px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:rgba(255,255,255,.07)}
+.logos{display:flex;align-items:center;justify-content:space-between;gap:12px;max-width:760px;margin:0 auto}
+.logos img.a{width:68px;height:68px}.logos img.h{width:118px;height:auto}
+h1{font-size:clamp(28px,7.5vw,40px);line-height:1.05;margin:18px auto 6px;max-width:760px;font-weight:800;letter-spacing:-.01em}
+.sub{max-width:760px;margin:0 auto;opacity:.88;font-size:15px}
+.stats{max-width:760px;margin:16px auto 0;display:flex;gap:8px;flex-wrap:wrap}
+.stats span{background:rgba(255,255,255,.14);border-radius:999px;padding:4px 12px;font-size:14px;font-weight:600}
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);padding:12px 16px 10px;border-bottom:1px solid var(--line)}
+.bar>div{max-width:760px;margin:0 auto}
+.search{position:relative}
+.search svg{position:absolute;left:14px;top:50%;transform:translateY(-50%);width:20px;height:20px;stroke:var(--soft)}
+#q{width:100%;font:inherit;font-size:17px;padding:12px 44px 12px 44px;border-radius:14px;border:2px solid var(--line);background:var(--card);color:var(--ink);outline:none}
+#q:focus{border-color:var(--medio)}
+#clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:36px;height:36px;border:0;border-radius:50%;background:transparent;font-size:22px;color:var(--soft);cursor:pointer;display:none}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px;background:var(--claro);padding:4px;border-radius:14px}
+.tabs button{border:0;border-radius:10px;padding:10px 6px;min-height:44px;font-weight:700;font-size:15px;background:transparent;color:var(--soft);cursor:pointer;display:flex;align-items:center;justify-content:center;gap:6px}
+.tabs button[aria-selected=true]{background:var(--verde);color:#fff;box-shadow:0 2px 8px rgba(1,68,61,.25)}
+.tabs svg{width:18px;height:18px}
+.chips{display:flex;gap:6px;margin-top:10px;overflow-x:auto;scrollbar-width:none}
+.chips button{flex:none;border:1.5px solid var(--line);background:var(--card);border-radius:999px;padding:6px 12px;min-height:36px;font-size:14px;font-weight:600;color:var(--soft);cursor:pointer}
+.chips button[aria-pressed=true]{border-color:var(--verde);color:var(--verde);background:var(--claro)}
+main{max-width:760px;margin:0 auto;padding:14px 12px 30px}
+.grp{background:var(--card);border-radius:18px;margin-bottom:10px;box-shadow:0 1px 3px rgba(1,68,61,.08);overflow:hidden;border:1px solid var(--line)}
+.grp>button{width:100%;display:flex;align-items:center;gap:12px;padding:12px 14px;border:0;background:transparent;cursor:pointer;text-align:left;min-height:64px}
+.ico{flex:none;width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:var(--claro);color:var(--verde)}
+.ico svg{width:26px;height:26px}
+.gt{flex:1}.gt b{display:block;font-size:17px;line-height:1.2}.gt small{color:var(--soft);font-size:13.5px}
+.chev{flex:none;width:22px;height:22px;stroke:var(--soft);transition:transform .2s}
+.grp.open .chev{transform:rotate(90deg)}
+.items{display:none;padding:0 10px 10px}
+.grp.open .items{display:block}
+.sitio{font-size:13px;font-weight:700;color:var(--verde);margin:12px 4px 6px;display:flex;align-items:center;gap:6px}
+.sitio::after{content:"";flex:1;height:1px;background:var(--line)}
+.it{border:1px solid var(--line);border-radius:14px;padding:11px 12px;margin-top:8px;background:light-dark(#fbfdfd,#16282a)}
+.it.nohay{opacity:.72}
+.ih{display:flex;gap:8px;align-items:flex-start;justify-content:space-between}
+.it h3{margin:0;font-size:16px;line-height:1.3;font-weight:700}
+.tag{flex:none;font-size:12px;font-weight:700;border-radius:999px;padding:2px 9px;white-space:nowrap}
+.t-ok{background:var(--claro);color:var(--okT)}.t-pc{background:var(--ambar);color:var(--ambarT)}.t-no{background:var(--rojo);color:var(--rojoT)}
+.det{display:inline-block;margin-top:5px;background:var(--claro);color:var(--ink);border-radius:8px;padding:2px 8px;font-size:14px;font-weight:600}
+.uso{margin:5px 0 0;font-size:14.5px;color:var(--soft)}
+.loc{margin-top:8px;display:grid;gap:5px}
+.loc div{display:flex;gap:8px;align-items:flex-start;font-size:14.5px}
+.zn{flex:none;font-size:12px;font-weight:800;color:#fff;border-radius:7px;padding:2px 7px;margin-top:1px}
+.rc{font-size:12px;font-weight:700;color:var(--soft);border:1px solid var(--line);border-radius:7px;padding:1px 6px;flex:none;margin-top:1px}
+.aviso{margin-top:8px;background:var(--ambar);color:var(--ambarT);border-radius:10px;padding:6px 10px;font-size:14px;display:flex;gap:6px}
+.meta{margin-top:7px;font-size:12.5px;color:var(--soft);display:flex;gap:12px;flex-wrap:wrap}
+.th{flex:none;display:flex}.th img{width:46px;height:46px;object-fit:cover;border-radius:12px;border:2px solid var(--card);background:#fff;margin-left:-14px;box-shadow:0 1px 3px rgba(0,0,0,.15)}.th img:first-child{margin-left:0}
+.th.none{width:46px;height:46px;border-radius:12px;background:var(--claro);color:var(--verde);font-weight:800;display:grid;place-items:center;font-size:18px}
+.zb{flex:none;min-width:46px;height:46px;padding:0 6px;border-radius:12px;color:#fff;font-weight:800;display:grid;place-items:center;font-size:15px}
+figure.ph{margin:10px 0 0}figure.ph img{display:block;width:100%;max-height:200px;object-fit:contain;border-radius:10px;background:#fff}
+figcaption{font-size:12px;color:var(--soft);margin-top:4px;line-height:1.35}figcaption a{color:inherit}
+.ver{margin:8px 0 0;font-size:14px}.ver a{color:var(--verde);font-weight:700}
+.empty{text-align:center;color:var(--soft);padding:40px 10px}
+mark{background:light-dark(#c6ebe4,#1f5d53);color:inherit;border-radius:3px;padding:0 1px}
+footer{max-width:760px;margin:0 auto;padding:6px 16px 40px;color:var(--soft);font-size:13px;text-align:center}
+footer b{color:var(--ink)}
+:focus-visible{outline:3px solid var(--medio);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.chev{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logos"><img class="a" src="logo-anestesia.png" alt="Servicio de Anestesiología, Reanimación y Terapéutica del Dolor"><img class="h" src="logo-son-espases.png" alt="Hospital Universitari Son Espases"></div>
+  <h1>Material de vía aérea pediátrica</h1>
+  <p class="sub">Dónde está cada cosa: carro de VAD pediátrico, control F y almacenes de anestesia.</p>
+  <div class="stats" id="stats"></div>
+</header>
+<div class="bar"><div>
+  <div class="search">
+    <svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    <input id="q" type="search" placeholder="Busca: frova, 28, bloqueador, estantería 14…" autocomplete="off" aria-label="Buscar material">
+    <button id="clear" aria-label="Borrar búsqueda">×</button>
+  </div>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="t-tipo" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Por tipo</button>
+    <button role="tab" id="t-ubic" aria-selected="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>Por ubicación</button>
+  </div>
+  <div class="chips" id="chips"></div>
+</div></div>
+<main id="list"><p class="empty">Cargando…</p></main>
+<footer><b>Servicio de Anestesiología, Reanimación y Terapéutica del Dolor</b><br>Hospital Universitari Son Espases · <span id="upd"></span></footer>
+
+<script type="text/csv" id="datos">Grupo,Material,Tallas / detalle,Uso / con qué tubo,Estado,Zona,Sitio,Zona 2,Sitio 2,Recambio: zona,Recambio: sitio,SAP,Unidades,Aviso,También se busca como,Foto (enlace),Mostrar
+Tubos de doble luz,TDL izquierdo Rüsch (Teleflex),26 Fr,,Disponible,Almacén F,"Fondo: estantería 7 (metálica), balda de arriba",,,,,107853,5,,"doble luz, Robertshaw, DLT",,Sí
+Tubos de doble luz,TDL izquierdo Rüsch (Teleflex),28 Fr,,Disponible,Almacén F,"Fondo: estantería 7 (metálica), balda de arriba",,,,,107856,,,"doble luz, DLT",,Sí
+Tubos de doble luz,TDL derecho Rüsch (Teleflex),28 Fr,,Por confirmar,,,,,,,,1,Ubicación y SAP por confirmar (¿comparte SAP con el izquierdo de 28?),"doble luz, DLT",,Sí
+Tubos de doble luz,TDL derecho,26 Fr,,No hay,,,,,,,,0,,"doble luz, DLT",,Sí
+Tubos de doble luz,TDL izquierdo y derecho,32 Fr,,No hay,,,,,,,,0,No hay hueco ni pegatina de SAP: se pasa directamente al 35 Fr,"doble luz, DLT",,Sí
+Tubos de doble luz,TDL derecho,35 Fr,,Disponible,Almacén F,"Fondo: estantería 7 (metálica), balda de arriba",,,,,102837,3,,"doble luz, DLT",,Sí
+Tubos de doble luz,TDL izquierdo,35 Fr,,Disponible,Almacén F,"Fondo: estantería 7 (metálica), balda de arriba",,,,,1026667,5,,"doble luz, DLT",,Sí
+Tubos de doble luz,TDL izquierdo Ambu con cámara integrada,35-41 Fr,Se conecta al monitor Ambu del control F,Disponible,Almacén VAD ANR,Estantería izquierda,,,,,,,,"doble luz con cámara, VivaSight",,Sí
+Bloqueadores bronquiales,EZ-Blocker,"7 Fr (2,33 mm)",,Disponible,Almacén F,Pared izquierda (colgado),Almacén D,Pared del fondo,,,,3,En el almacén F la pegatina amarilla pone «tubo bronquial dilatador en Y». En el almacén D falta el adaptador.,"bloqueador en Y, Teleflex","fotos/ez-blocker.jpg | En un maniquí. Moritz A, et al. J Cardiothorac Surg. 2018;13:77 (fig. 1), CC BY 4.0 | https://doi.org/10.1186/s13019-018-0767-9",Sí
+Bloqueadores bronquiales,Adaptador del EZ-Blocker,Conexión para fijarlo,,Disponible,Almacén F,Pared izquierda (colgado),,,,,,4,,EZ blocker adaptador,,Sí
+Bloqueadores bronquiales,Uniblocker (Fuji),5 Fr,,Disponible,Almacén VAD ANR,Estantería izquierda,,,,,115488,,,bloqueador Fuji,"fotos/uniblocker.png | Conector arriba y balón abajo. Recortada de Gagnon S, et al. Can Respir J. 2017;2017:1565030 (fig. 2), CC BY 4.0 | https://doi.org/10.1155/2017/1565030",Sí
+Bloqueadores bronquiales,Uniblocker (Fuji),7 Fr,,No hay,,,,,,,,0,No hay hueco ni pegatina de SAP,bloqueador Fuji,,Sí
+Bloqueadores bronquiales,Catéter de embolectomía Fogarty,2-3 Fr / 4-5 Fr,Alternativa en menores de 2 años,Por confirmar,,,,,,,,,Pendiente de revisar,Fogarty,,Sí
+Bloqueadores bronquiales,Tubo Univent,,,Por confirmar,,,,,,,,,,Univent,,Sí
+Fibroscopios y torres,Fibrobroncoscopio desechable Vathin Zero (rosa),"2,2 mm, 60 cm, sin canal",,Disponible,Sala de pediatría,Junto a la torre Vathin (por confirmar),,,,,,,,"fibro, FBS, Vathin",,Sí
+Fibroscopios y torres,Fibrobroncoscopio desechable Vathin Ultra-slim (amarillo),"2,6 mm, 60 cm, con canal",,Disponible,Sala de pediatría,Junto a la torre Vathin (por confirmar),,,,,,,,"fibro, FBS, Vathin",,Sí
+Fibroscopios y torres,Torre Vathin,Pantalla para los fibros Vathin,,Disponible,Sala de pediatría,Por confirmar,,,,,,,,"pantalla, monitor",,Sí
+Fibroscopios y torres,Fibrobroncoscopio desechable Ambu (naranja),"DE 5,8 mm, canal 2,8 mm",,Disponible,Control F,Torre Ambu,,,Almacén VAD ANR,,,,,"fibro, FBS, aScope",,Sí
+Fibroscopios y torres,Fibrobroncoscopio desechable Ambu (gris),"DE 3,8 mm, canal 1,2 mm",,Disponible,Control F,Torre Ambu,,,Almacén VAD ANR,,,,,"fibro, FBS, aScope",,Sí
+Fibroscopios y torres,Fibroscopio Karl Storz,"2,8 mm, con canal, fuente de luz externa",,Disponible,Sala de pediatría,Torre de VAD,,,,,,,La imagen sale muy pequeña en la parte de abajo de la pantalla; en la de arriba no se ve,"fibro, Storz",,Sí
+Fibroscopios y torres,Videoendoscopio FIVE (reutilizable),"2,8 mm y 3,0 mm",,Por confirmar,,,,,,,,,Ubicación por confirmar (el protocolo VAD lo sitúa en el carro VAD pediátrico),"FIVE, fibro",,Sí
+Fibroscopios y torres,Broncoscopio rígido pediátrico,,Lo tiene ORL,Disponible,ORL,,,,,,,,,rígido,,Sí
+Videolaringoscopios,Videolaringoscopio C-MAC,"Palas Miller 0, Miller 1 y Macintosh 2",,Disponible,Sala de pediatría,Torre de VAD,,,,,,,¿Debería haber pala Macintosh 3?,"C-MAC, VL, Storz","https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/4th_generation_Video_Laryngoscope.jpg/500px-4th_generation_Video_Laryngoscope.jpg | KARL STORZ Endoskope, CC BY-SA 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:4th_generation_Video_Laryngoscope.jpg",Sí
+Videolaringoscopios,Videolaringoscopio MedCaptain,Palas Macintosh 1 y 2,,Disponible,Control F,,,,,,,,,"VL, Medcaptain",,Sí
+Videolaringoscopios,"Airtraq neonatal (gris), talla 0","TOT 2,5-3,5; apertura bucal mínima 11 mm",,Disponible,Almacén F,"Pared derecha, estantería 13, fila 9",,,,,113753,,,Airtraq gris,"https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Airtraq.JPG/500px-Airtraq.JPG | Imagen orientativa (otra talla). Ochiwar, CC BY-SA 3.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Airtraq.JPG",Sí
+Videolaringoscopios,"Airtraq pediátrico (lila), talla 1","TOT 4,0-5,5; apertura bucal mínima 12 mm",,Disponible,Almacén F,"Pared derecha, estantería 13, fila 8",,,,,113752,,,Airtraq lila,"https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Airtraq.JPG/500px-Airtraq.JPG | Imagen orientativa (otra talla). Ochiwar, CC BY-SA 3.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Airtraq.JPG",Sí
+Videolaringoscopios,Airtraq verde,,,Por confirmar,,,,,,,,,,Airtraq verde,,No
+Tubos endotraqueales y nasales,TOT 2 sin balón Shiley,"DE 2,9 mm",,Disponible,Almacén F,"Pared derecha, estantería 14, fila 10",,,,,,,,"tubo endotraqueal, TET",,Sí
+Tubos endotraqueales y nasales,"TOT 2,5 con balón","Rüsch (DE 4 mm) y Shiley (DE 3,8 mm)",,Disponible,Almacén F,Junto a la caja azul de las bigoteras,,,,,,,Ubicación provisional: buscarle otro sitio,"tubo endotraqueal, TET",,Sí
+Tubos endotraqueales y nasales,TOT 3 con balón,"Rüsch (DE 5 mm) y Endosid (DE 4,2 mm)",,Disponible,Almacén F,"Pared derecha, estantería 14, fila 7",,,,,,,,"tubo endotraqueal, TET",,Sí
+Tubos endotraqueales y nasales,TOT 3 anillado con balón Easytube,"DE 4,6 mm",,Disponible,Almacén F,"Pared derecha, estantería 14, fila 5",,,,,,,,"anillado, flexometálico",,Sí
+Tubos endotraqueales y nasales,TOT Montandon (Shiley),≥ 7 mm,,Disponible,Almacén F,"Pared derecha, estantería 12, fila 2",,,,,,,,"Montandon, traqueostomía",,Sí
+Tubos endotraqueales y nasales,Tritube,"DE 4,4 mm",¿Mayores de 40 kg? (por confirmar),Disponible,Control F,Carro VAD adulto,,,Almacén VAD ANR,Estantería izquierda,117914,,,"Tritube, Evone",,Sí
+Tubos endotraqueales y nasales,Tubo nasal de doble luz de silicona (ventilación nasal),"DE 4 mm, DI 2,5 mm, 12 Fr, 6 cm",,Disponible,Control F,"Carro pediátrico, 4.º cajón",Control D,"Carro pediátrico, 5.º cajón (por confirmar)",,,,,Revisado como «carro ped» y «carro ped 2»: confirmar cuál está en cada control,"binasal, nasofaríngeo",,Sí
+Tubos endotraqueales y nasales,Cánula de traqueostomía Shiley,,,Por confirmar,,,,,,,,,,traqueostomía,"https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Tracheostomy_tube_cuffed.jpg/500px-Tracheostomy_tube_cuffed.jpg | Imagen orientativa (cánula con balón de otra marca). Tenbergen, CC BY-SA 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Tracheostomy_tube_cuffed.jpg",Sí
+Mascarillas laríngeas,Mascarilla laríngea SupraCare (anillada),Tallas 1 (0-5 kg) a 3 (30-50 kg),,Disponible,Almacén F,"Pared derecha, estantería 13, fila 7",,,,,,,,"ML, supraglótico",,Sí
+Mascarillas laríngeas,Mascarilla laríngea Ambu AuraGain,"Tallas 1 (2-5 kg) a 2,5 (20-30 kg)",,Disponible,Almacén F,"Pared derecha, estantería 13, fila 6",,,,,,,,"ML, supraglótico",,Sí
+Mascarillas laríngeas,Mascarilla laríngea i-gel,"Tallas 1 (2-5 kg) a 2,5 (25-35 kg)",,Disponible,Almacén F,"Pared derecha, estantería 13, fila 5",,,,,,,,"ML, supraglótico, igel","https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Masques_laryng%C3%A9s-_LMA_Unique_et_I-gel.jpg/500px-Masques_laryng%C3%A9s-_LMA_Unique_et_I-gel.jpg | La i-gel es la de la derecha. CYP3A42D6, CC BY-SA 4.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Masques_laryng%C3%A9s-_LMA_Unique_et_I-gel.jpg",Sí
+Guías e intercambiadores,Guía de Frova pediátrica (Cook),"8 Fr (2,6 mm), 35 cm",TOT ≥ 3 mm,Disponible,Almacén F,Pared izquierda (colgado),Almacén D,Pared del fondo,,,102593,,"Una pegatina de la pared derecha (estantería 14, fila 1) pone «Inter traqueal 8 CH»: es la misma guía","Inter traqueal 8 CH, bougie, Frova",,Sí
+Guías e intercambiadores,Guía de Frova (Cook),"14 Fr (4,6 mm), 70 cm",Con adaptador RapidFit Luer Lock y de 15 mm,Disponible,Almacén F,Pared izquierda (colgado),Almacén D,Pared del fondo,,,102599,,,"bougie, Frova",,Sí
+Guías e intercambiadores,Bougie Boussignac pediátrica azul (Vygon),"10 Fr (3,33 mm)","TOT 4-5,5",Disponible,Almacén F,"Pared derecha, estantería 14, fila 1",,,,,117055,,,"bougie, Boussignac",,Sí
+Guías e intercambiadores,Bougie Boussignac neonatal roja (Vygon),6 Fr (2 mm),"TOT 2,5-3,5",Disponible,Almacén F,"Pared derecha, estantería 14, fila 1",,,,,117056,,,"bougie, Boussignac",,Sí
+Guías e intercambiadores,Estilete de intubación Portex (Smiths Medical),2 mm DE × 255 mm,"Para dar forma a TOT 2,5-4,5",Disponible,Almacén F,"Pared derecha, estantería 14, fila 1",,,,,,,,"fiador, estilete","https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Tracheal_tube_stylet.JPG/500px-Tracheal_tube_stylet.JPG | Imagen orientativa (estilete de adulto). DiverDave, CC BY 3.0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Tracheal_tube_stylet.JPG",Sí
+Guías e intercambiadores,Intercambiador de tubo Cook,"14 Fr (4,6 mm), 83 cm",TET ≥ 5 mm. Para cambiar el TDL por un TET al final,Por confirmar,Control F,Colgado en el carro pediátrico (por confirmar),Almacén D,Pared del fondo,,,107287,,El hueco del almacén D está vacío,"intercambiador, Cook, exchange",,Sí
+Guías e intercambiadores,Intercambiador de tubo Cook,"19 Fr, 83 cm",Para cambiar el TDL por un TET al final (TET mínimo por confirmar),Disponible,Almacén F,Pared izquierda (colgado),Almacén D,Pared del fondo,,,103306,4,,"intercambiador, Cook, exchange",,Sí
+Oxigenación y rescate,Cricath,"DI 2 mm, 7 cm",Cánula de cricotiroidotomía para ventilar con Ventrain,Disponible,Control F,Carro pediátrico,,,Almacén VAD ANR,Estantería izquierda,,,,"cricotiroidotomía, FONA",,Sí
+Oxigenación y rescate,Ventrain,,Ventilación por cánula fina o guía en obstrucción,Disponible,Control F,Carro pediátrico,,,Almacén VAD ANR,Estantería izquierda,,,,"FONA, jet",,Sí
+Oxigenación y rescate,Set de cricotiroidotomía Melker y Arndt (Cook) + set quirúrgico,9 Fr (mayores de 8 años),,Por confirmar,,,,,,,,,Ubicación por confirmar,"FONA, cricotiroidotomía",,Sí
+Oxigenación y rescate,Cánula nasal de alto flujo pediátrica,,Oxigenación apneica,Por confirmar,,,,,,,,,Pendiente de confirmar si la hay,"alto flujo, Optiflow, THRIVE",,Sí
+Oxigenación y rescate,Gafas nasales con capnografía,,,Por confirmar,Almacén F,"Pared derecha, estantería 13, fila 5",,,,,,,"Falta confirmar si son pediátricas (las de adulto están en la estantería 5, fila 1)","capnografía, gafas",,Sí
+Oxigenación y rescate,Cánula nasofaríngea («Guedel nasal») Portex,≥ 6 mm (DE 8 mm),,Disponible,Almacén F,"Pared derecha, estantería 13, fila 5",,,,,,,,"Wendl, nasofaríngea","https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Portex-nazofaringeal-airway.jpg/500px-Portex-nazofaringeal-airway.jpg | Adaamoxi, CC0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Portex-nazofaringeal-airway.jpg",Sí
+Conectores y accesorios,Conector en codo blanco con membrana,,Para entrar con el fibro,Disponible,Almacén D,"Estantería 6, fila 6",,,,,,,,"codo, fibro, adaptador",,Sí
+Conectores y accesorios,Conector con MDI,,Para inhaladores presurizados,Disponible,Almacén D,"Estantería 6, fila 6",,,,,,,,"inhalador, MDI",,Sí
+Conectores y accesorios,Conector en codo con Luer Lock,,Para el capnógrafo neonatal,Disponible,Almacén D,"Estantería 6, fila 6",,,,,,,,"codo, capnografía",,Sí
+Conectores y accesorios,Adaptador multipuerto para bloqueador y fibro (suelto),,Para pasar bloqueador y fibro a la vez,Por confirmar,,,,,,,,,Ubicación por confirmar,"multipuerto, adaptador",,Sí
+Conectores y accesorios,Manómetro de neumotaponamiento,,,Por confirmar,,,,,,,,,Ubicación por confirmar,"manómetro, balón",,Sí
+Conectores y accesorios,Pinza de Magill pediátrica,,,Por confirmar,,,,,,,,,Ubicación por confirmar,Magill,"https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Magill_forceps.jpg/500px-Magill_forceps.jpg | Imagen orientativa (modelo de adulto). دماوندی, CC0, Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Magill_forceps.jpg",Sí
+</script>
+<script>
+{
+// Enlace CSV de la hoja de Google (Archivo > Compartir > Publicar en la Web > CSV). Vacío = usar los datos de este archivo.
+const SHEET_URL = "https://docs.google.com/spreadsheets/d/1Jez0veP5ot3Ra8HoWOCVrM36FYvXdHb99b5xDtYW3cU/gviz/tq?tqx=out:csv";
+
+const ZONAS = ["Sala de pediatría","Control D","Control F","Almacén F","Almacén D","Almacén VAD ANR","ORL"];
+const ZCOL = {"Sala de pediatría":"#c2185b","Control D":"#00838f","Control F":"#0c776f","Almacén F":"#2f6fa3","Almacén D":"#7a4fa0","Almacén VAD ANR":"#b45f1a","ORL":"#5b6770"};
+const ZABR = {"Sala de pediatría":"Ped","Control D":"D","Control F":"F","Almacén F":"F","Almacén D":"D","Almacén VAD ANR":"VAD","ORL":"ORL"};
+const ZDESC = {"Sala de pediatría":"Torre de VAD (fibro y palas de C-MAC)","Control D":"Carro pediátrico","Control F":"Carro pediátrico, carro VAD adulto y torre Ambu","Almacén F":"Pared izquierda, estanterías y estantería 7","Almacén D":"Pared del fondo y estantería 6","Almacén VAD ANR":"Estantería izquierda","ORL":"Material que guarda ORL"};
+const ESTADOS = [["todo","Todo"],["Disponible","Disponible"],["Por confirmar","Por confirmar"],["No hay","No hay"]];
+
+const $ = id => document.getElementById(id);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm = s => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const zcol = z => ZCOL[z] || "#5b6770";
+
+function parseCSV(t){
+  const rows=[];let row=[],f="",q=false;
+  for(let i=0;i<t.length;i++){const c=t[i];
+    if(q){if(c=='"'){if(t[i+1]=='"'){f+='"';i++}else q=false}else f+=c}
+    else if(c=='"')q=true; else if(c==','){row.push(f);f=""}
+    else if(c=='\n'||c=='\r'){if(c=='\r'&&t[i+1]=='\n')i++;row.push(f);rows.push(row);row=[];f=""}
+    else f+=c}
+  if(f!==""||row.length){row.push(f);rows.push(row)}
+  return rows.filter(r=>r.some(x=>x.trim()!==""));
+}
+const KEYS = {grupo:"grupo",material:"material","tallas / detalle":"detalle","uso / con que tubo":"uso",estado:"estado",zona:"zona",sitio:"sitio","zona 2":"zona2","sitio 2":"sitio2","recambio: zona":"rzona","recambio: sitio":"rsitio",sap:"sap",unidades:"uds",aviso:"aviso","tambien se busca como":"alias","foto (enlace)":"foto",mostrar:"mostrar"};
+function foto(f){if(!f)return null;const [src,cap,url]=f.split('|').map(x=>x.trim());
+  if(!/^(https:\/\/|fotos\/)/.test(src||''))return null;
+  if(/\.(jpe?g|png|webp|gif)(\?.*)?$/i.test(src)||src.startsWith('fotos/'))return {src,cap,url:/^https:\/\//.test(url||'')?url:''};
+  return {link:src,cap};}
+function toItems(t){
+  const r=parseCSV(t.trim()); const h=r.shift().map(x=>KEYS[norm(x).trim()]||norm(x).trim());
+  return r.map((a,i)=>{const o={id:i};h.forEach((k,j)=>o[k]=(a[j]||"").trim());
+    o.estado = o.estado||"Disponible"; o.grupo=o.grupo||"Otros";
+    o.locs=[]; if(o.zona)o.locs.push({z:o.zona,s:o.sitio}); if(o.zona2)o.locs.push({z:o.zona2,s:o.sitio2});
+    if(o.rzona)o.locs.push({z:o.rzona,s:o.rsitio,r:1});
+    o.ph=foto(o.foto);
+    o.txt=norm([o.grupo,o.material,o.detalle,o.uso,o.sitio,o.zona,o.sitio2,o.zona2,o.rzona,o.rsitio,o.sap,o.aviso,o.alias].join(" "));
+    return o}).filter(o=>o.material && norm(o.mostrar)!=="no");
+}
+
+let ITEMS=[], view="tipo", est="todo", open=new Set(), q="";
+try{view=localStorage.getItem("vad_view")||"tipo"}catch(e){}
+
+function hl(s){s=esc(s); if(!q)return s; const words=q.split(/\s+/).filter(w=>w.length>1); if(!words.length)return s;
+  // resalta sin tener en cuenta tildes
+  const src=s, n=norm(src); let out="",i=0; const marks=[];
+  words.forEach(w=>{let p=0;while((p=n.indexOf(w,p))>-1){marks.push([p,p+w.length]);p+=w.length}});
+  marks.sort((a,b)=>a[0]-b[0]); let last=0;
+  for(const [a,b] of marks){if(a<last)continue; out+=src.slice(last,a)+"<mark>"+src.slice(a,b)+"</mark>"; last=b}
+  return out+src.slice(last);
+}
+const TAG = e => e==="No hay"?'<span class="tag t-no">No hay</span>':e==="Por confirmar"?'<span class="tag t-pc">Por confirmar</span>':'<span class="tag t-ok">Disponible</span>';
+
+function card(o, hideZone){
+  const locs=o.locs.filter(l=>!hideZone||!(l.z===hideZone.z&&l.s===hideZone.s&&!!l.r===!!hideZone.r));
+  return `<article class="it${o.estado==="No hay"?" nohay":""}">
+  <div class="ih"><h3>${hl(o.material)}</h3>${TAG(o.estado)}</div>
+  ${o.detalle?`<span class="det">${hl(o.detalle)}</span>`:""}
+  ${o.uso?`<p class="uso">${hl(o.uso)}</p>`:""}
+  ${locs.length?`<div class="loc">${locs.map(l=>`<div>${l.r?'<span class="rc">Recambio</span>':""}<span class="zn" style="background:${zcol(l.z)}">${hl(l.z)}</span><span>${hl(l.s||"")}</span></div>`).join("")}</div>`:""}
+  ${o.aviso?`<div class="aviso"><span aria-hidden="true">⚠︎</span><span>${hl(o.aviso)}</span></div>`:""}
+  ${o.ph&&o.ph.src?`<figure class="ph"><img loading="lazy" src="${esc(o.ph.src)}" alt="${esc(o.material)}">${o.ph.cap?`<figcaption>${o.ph.url?`<a href="${esc(o.ph.url)}" target="_blank" rel="noopener">${esc(o.ph.cap)}</a>`:esc(o.ph.cap)}</figcaption>`:""}</figure>`:""}
+  ${o.ph&&o.ph.link?`<p class="ver"><a href="${esc(o.ph.link)}" target="_blank" rel="noopener">Ver foto del fabricante ↗</a></p>`:""}
+  ${o.sap?`<div class="meta"><span>SAP ${hl(o.sap)}</span></div>`:""}
+</article>`;
+}
+function grp(key,title,sub,icon,body,color){
+  const isOpen=q||open.has(key);
+  return `<section class="grp${isOpen?" open":""}" data-k="${esc(key)}">
+  <button aria-expanded="${!!isOpen}">${icon}
+  <span class="gt"><b>${esc(title)}</b><small>${esc(sub)}</small></span>
+  <svg class="chev" viewBox="0 0 24 24" fill="none" stroke-width="2.4" stroke-linecap="round"><path d="m9 6 6 6-6 6"/></svg></button>
+  <div class="items">${body}</div></section>`;
+}
+const thumbs = its => {const p=its.filter(o=>o.ph&&o.ph.src).slice(0,3); return p.length?`<span class="th">${p.map(o=>`<img src="${esc(o.ph.src)}" alt="" loading="lazy">`).join('')}</span>`:`<span class="th none">${its.length}</span>`;};
+const zbadge = (z,c)=>`<span class="zb" style="background:${c}">${esc(ZABR[z]||z.slice(0,3))}</span>`;
+const svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
+const plural = (n,a,b)=>`${n} ${n===1?a:b}`;
+
+function render(){
+  const words=q.split(/\s+/).filter(Boolean);
+  const list=ITEMS.filter(o=>(est==="todo"||o.estado===est)&&words.every(w=>o.txt.includes(w)));
+  let html="";
+  if(view==="tipo"){
+    const groups=[...new Set(ITEMS.map(o=>o.grupo))];
+    for(const g of groups){const its=list.filter(o=>o.grupo===g); if(!its.length)continue;
+      const fal=its.filter(o=>o.estado!=="Disponible").length;
+      html+=grp("g:"+g,g,plural(its.length,"elemento","elementos")+(fal?` · ${fal} por confirmar o no hay`:""),thumbs(its),its.map(o=>card(o)).join(""));}
+  }else{
+    const zs=[...new Set([...ZONAS,...ITEMS.flatMap(o=>o.locs.map(l=>l.z))])];
+    for(const z of zs){
+      const ent=[]; list.forEach(o=>o.locs.forEach(l=>{if(l.z===z)ent.push({o,l})}));
+      if(!ent.length)continue;
+      const sit=[...new Set(ent.map(e=>(e.l.r?"Recambio · ":"")+(e.l.s||"Sin especificar")))].sort((a,b)=>a.localeCompare(b,"es",{numeric:true}));
+      let body="";
+      for(const s of sit){const es=ent.filter(e=>((e.l.r?"Recambio · ":"")+(e.l.s||"Sin especificar"))===s);
+        body+=`<div class="sitio">${hl(s)}</div>`+es.map(e=>card(e.o,e.l)).join("");}
+      const n=new Set(ent.map(e=>e.o.id)).size;
+      html+=grp("z:"+z,z,(ZDESC[z]?ZDESC[z]+" · ":"")+plural(n,"elemento","elementos"),zbadge(z,zcol(z)),body);
+    }
+    const sin=list.filter(o=>!o.locs.length);
+    if(sin.length)html+=grp("z:_sin","Sin ubicación",plural(sin.length,"elemento","elementos")+" · no hay o por localizar",zbadge("—","#8a9693"),sin.map(o=>card(o)).join(""));
+  }
+  $("list").innerHTML=html||`<p class="empty">No hay nada que coincida con «${esc(q)}».</p>`;
+  $("clear").style.display=q?"block":"none";
+  $("t-tipo").setAttribute("aria-selected",view==="tipo"); $("t-ubic").setAttribute("aria-selected",view==="ubic");
+  $("chips").innerHTML=ESTADOS.map(([k,l])=>`<button data-e="${k}" aria-pressed="${est===k}">${l}</button>`).join("");
+}
+function stats(){
+  const d=ITEMS.filter(o=>o.estado==="Disponible").length, g=new Set(ITEMS.map(o=>o.grupo)).size, z=new Set(ITEMS.flatMap(o=>o.locs.map(l=>l.z))).size;
+  $("stats").innerHTML=`<span>${plural(d,"material disponible","materiales disponibles")}</span><span>${g} tipos</span><span>${z} ubicaciones</span>`;
+}
+function load(text,src){ITEMS=toItems(text);stats();render();$("upd").textContent=src;}
+
+$("list").addEventListener("click",e=>{const b=e.target.closest(".grp>button"); if(!b)return; const s=b.parentElement,k=s.dataset.k;
+  if(s.classList.toggle("open"))open.add(k); else open.delete(k); b.setAttribute("aria-expanded",s.classList.contains("open"));});
+$("chips").addEventListener("click",e=>{const b=e.target.closest("button"); if(!b)return; est=b.dataset.e; render();});
+$("q").addEventListener("input",e=>{q=norm(e.target.value.trim()); render();});
+$("clear").addEventListener("click",()=>{$("q").value="";q="";render();$("q").focus();});
+for(const [id,v] of [["t-tipo","tipo"],["t-ubic","ubic"]])$(id).addEventListener("click",()=>{view=v;open.clear();try{localStorage.setItem("vad_view",v)}catch(e){};render();});
+
+const local=$("datos").textContent;
+const hoy=new Date().toLocaleDateString("es-ES",{day:"numeric",month:"long",year:"numeric"});
+if(SHEET_URL && !SHEET_URL.startsWith("{{")){
+  let cached=null; try{cached=localStorage.getItem("vad_csv")}catch(e){}
+  load(cached||local, cached?"datos guardados en este móvil":"revisión de 25 de diciembre de 2026");
+  fetch(SHEET_URL+(SHEET_URL.includes("?")?"&":"?")+"t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.text()})
+    .then(t=>{if(!/material/i.test(t.slice(0,400)))throw 0; try{localStorage.setItem("vad_csv",t)}catch(e){}; load(t,"datos al día ("+hoy+")");})
+    .catch(()=>{});
+}else load(local,"revisión de 25 de diciembre de 2026");
+}
+</script>
+</body>
+</html>
