@@ -164,7 +164,7 @@ Tubos de doble luz,TDL izquierdo Ambu con cámara integrada,35-41 Fr,Se conecta 
 <script>
 {
 // Enlace CSV de la hoja de Google (Archivo > Compartir > Publicar en la Web > CSV). Vacío = usar los datos de este archivo.
-const SHEET_URL = "https://docs.google.com/spreadsheets/d/1EZ386BCoNiarpJrbdqLWeNR55BubBACJwNSaU7G5h5k/gviz/tq?tqx=out:csv";
+const SHEET_URL = "https://docs.google.com/spreadsheets/d/1EZ386BCoNiarpJrbdqLWeNR55BubBACJwNSaU7G5h5k/gviz/tq?tqx=out:csv&headers=1";
 
 const ZONAS = ["Sala de pediatría","Control D","Control F","Almacén F","Almacén D","Almacén VAD ANR","ORL"];
 const ZCOL = {"Sala de pediatría":"#c2185b","Control D":"#00838f","Control F":"#0c776f","Almacén F":"#2f6fa3","Almacén D":"#7a4fa0","Almacén VAD ANR":"#b45f1a","ORL":"#5b6770"};
@@ -291,12 +291,13 @@ for(const [id,v] of [["t-tipo","tipo"],["t-ubic","ubic"]])$(id).addEventListener
 const local=$("datos").textContent;
 const hoy=new Date().toLocaleDateString("es-ES",{day:"numeric",month:"long",year:"numeric"});
 if(SHEET_URL && !SHEET_URL.startsWith("{{")){
-  let cached=null; try{cached=localStorage.getItem("vad_csv")}catch(e){}
-  load(cached||local, cached?"datos guardados en este móvil":"revisión de 25 de diciembre de 2026");
+  const valid=t=>{try{const r=parseCSV((t||"").trim()); if(r.length<11)return false; const h=r[0].map(x=>norm(x).trim()); if(!h.includes("grupo")||!h.includes("material"))return false; const mi=h.indexOf("material"); return r.slice(1).filter(a=>(a[mi]||"").trim()).length>=10;}catch(e){return false}};
+  let cached=null; try{cached=localStorage.getItem("vad_csv"); if(cached&&!valid(cached)){cached=null; localStorage.removeItem("vad_csv");}}catch(e){}
+  load(cached||local, cached?"datos guardados en este móvil":"revisión de 26 de diciembre de 2026");
   fetch(SHEET_URL+(SHEET_URL.includes("?")?"&":"?")+"t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.text()})
-    .then(t=>{if(!/material/i.test(t.slice(0,400)))throw 0; try{localStorage.setItem("vad_csv",t)}catch(e){}; load(t,"datos al día ("+hoy+")");})
+    .then(t=>{if(!valid(t))throw 0; try{localStorage.setItem("vad_csv",t)}catch(e){}; load(t,"datos al día ("+hoy+")");})
     .catch(()=>{});
-}else load(local,"revisión de 25 de diciembre de 2026");
+}else load(local,"revisión de 26 de diciembre de 2026");
 }
 </script>
 </body>
